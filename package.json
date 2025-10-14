@@ -1,0 +1,15 @@
+{
+  "name": "ksensetech-test",
+  "version": "1.0.0",
+  "description": "Patient risk scoring",
+  "scripts": {
+    "test": "tsx testRiskScoring.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "tsx": "^4.20.6"
+  },
+  "dependencies": {}
+}
+
